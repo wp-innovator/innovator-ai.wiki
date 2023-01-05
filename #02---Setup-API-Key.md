@@ -22,7 +22,8 @@ It would look like this -
 <img width="1078" alt="API-keys" src="https://user-images.githubusercontent.com/17502625/208306987-c6e2737f-c703-40b3-a0f5-dc3295dfb891.png">
 
 3. If everything's successful, then UI should look like this - 
-<img width="1125" alt="Settings-API-key-provided" src="https://user-images.githubusercontent.com/17502625/208307034-ea14bd08-a426-4050-977d-5a8ce98d577d.png">
+<img width="1125" alt="Settings-API-key-provided" src="https://user-images.githubusercontent.com/17502625/210713628-df1e7f4f-fa42-408d-8b68-59f27dcd7cf2.png">
+
 
 ## Ready and test AI Generated Content
 Your're ready to test your AI generated content in WordPress. You can go to 2 pages to test this -
